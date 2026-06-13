@@ -4,7 +4,7 @@ const fruits = ["Apple", "Banana", "Mango"];
 fruits.push("Orange");  //Add "Orange" using push().
 console.log(fruits);
 
-fruits.pop();  //Remove the last element using pop().
+fruits.pop();  //Removed the last element using pop().
 console.log(fruits);
 
 
